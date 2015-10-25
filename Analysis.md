@@ -1,0 +1,2 @@
+## gm2-field-core
+I started a separate project for developing analysis code.  It's incorporated as a submodule, but it's still very early in development.  The repository is here: https://github.com/uwmuonlab/gm2-field-core.
