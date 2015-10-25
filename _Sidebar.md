@@ -1,4 +1,7 @@
-#### [Wiki Home](Home)
+##### [Home](Home)
+
+-------
+
 * [Install](Install)
 * [Layout](Layout)
 * [Online](Online)
