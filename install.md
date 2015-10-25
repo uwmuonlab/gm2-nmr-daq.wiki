@@ -1,6 +1,3 @@
-#The g-2 NMR-DAQ
-This document is a draft of a guide to setting up and using the g-2 NMR-DAQ.  It is a work in progress as is the DAQ itself, but it's time to start.
-
 ##Getting Started
 ###Installing Scientific Linux 6
 We are going start at the start here.  I made this guide based on getting a branch new computer up and running at Fermilab.  The first step was installing the OS itself which was done with a boot DVD from the Fermilab computing division. 
