@@ -4,7 +4,9 @@ The project tracks the g-2 field data acquisition which is based in the MIDAS fr
 
 * [Install](https://github.com/uwmuonlab/gm2-nmr-daq/wiki/Install)
 * [Layout](https://github.com/uwmuonlab/gm2-nmr-daq/wiki/Layout)
-* [Data Processing](https://github.com/uwmuonlab/gm2-nmr-daq/wiki/Data-Processing)
+* [Online](https://github.com/uwmuonlab/gm2-nmr-daq/wiki/Online)
+* [Offline](https://github.com/uwmuonlab/gm2-nmr-daq/wiki/Offline)
+* [Data](https://github.com/uwmuonlab/gm2-nmr-daq/wiki/Data)
 * [Analysis](https://github.com/uwmuonlab/gm2-nmr-daq/wiki/Analysis)
 * [Troubleshooting](https://github.com/uwmuonlab/gm2-nmr-daq/wiki/Troubleshooting)
 
