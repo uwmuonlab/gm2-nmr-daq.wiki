@@ -6,7 +6,7 @@ Here's what you need to know to operate the laser tracker:
 
 Laser Tracker Monument
 
-![Laser Tracker](http://imgur.com/07owTNA)
+[Laser Tracker](http://imgur.com/07owTNA)
 ![](http://imgur.com/07owTNA)
 
 ![Full Setup (Log in to Elog to see)](https://muon.npl.washington.edu/elog/g2/General+Field+Team/151007_122229/full_setup.jpg?lb=General+Field+Team)
