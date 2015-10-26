@@ -6,14 +6,13 @@ Here's what you need to know to operate the laser tracker:
 
 Laser Tracker Monument
 
-[Laser Tracker](http://imgur.com/07owTNA)
-![](http://imgur.com/07owTNA)
+![Laser tracker image didn't load (https://imgur.com/kfEIvvJ)](http://imgur.com/07owTNA)
 
-![Full Setup (Log in to Elog to see)](https://muon.npl.washington.edu/elog/g2/General+Field+Team/151007_122229/full_setup.jpg?lb=General+Field+Team)
+![Full setup image didn't load (http://imgur.com/kfEIvvJ)](http://imgur.com/kfEIvvJ)
 
 Servo Motor Panel:
 
-![API T2 Front Panel (Log in to Elog to see)](https://muon.npl.washington.edu/elog/g2/General+Field+Team/151007_122340/API_T2_front_panel.jpg?lb=General+Field+Team) 
+![API T2 front panel image didn't load (http://imgur.com/nJt4rtU)](http://imgur.com/nJt4rtU)
 
 ### Operation Steps
 
@@ -34,8 +33,7 @@ Servo Motor Panel:
 1. Close the Keyboard Drive / ADM box by clicking the x in the upper right
 1. You are now ready to trigger, either via the alligator clips (dry short) option on the cart (green plug in back of interface module), or via MIDAS DAQ (white cable from relay going to back of interface module)
 
-![API T2 Back Panel (Log in to Elog to see)](https://muon.npl.washington.edu/elog/g2/General+Field+Team/151007_122506/API_T2_back_panel.jpg?lb=General+Field+Team)
-API_T2_back_panel.jpg
+![API T2 Back Panel didn't load (http://imgur.com/g5B6jV2)](http://imgur.com/g5B6jV2)
 
 ### Recovery
 
