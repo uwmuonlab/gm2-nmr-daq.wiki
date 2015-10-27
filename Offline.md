@@ -53,5 +53,7 @@ cd <expt-dir>/offline
 Or in lieu of all that you can just use the python script in offline/src
 
 ```
-python src/crunch_runs.py <run-num>
+python scripts/crunch_runs.py <run-num>
 ```
+
+I've also added a script button to the ODB, so that the last run can be processed from the MIDAS run control page.
