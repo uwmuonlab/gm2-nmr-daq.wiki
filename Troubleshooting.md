@@ -25,3 +25,5 @@ odbedit -e -gm2-nmr -s 50000000
 mhelper daq restart
 ```
 
+Note that sometimes I have to recreate the ODB twice before the flood of error messages recede.
+
