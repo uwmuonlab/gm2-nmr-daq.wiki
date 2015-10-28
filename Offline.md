@@ -57,3 +57,14 @@ python scripts/crunch_runs.py <run-num>
 ```
 
 I've also added a script button to the ODB, so that the last run can be processed from the MIDAS run control page.
+
+### Full Scans
+The full scans are just a bunch of runs bundled together for convenience.  There is another python script to track these runs. To add a new set of runs defined as a full scan, try the following:
+```
+python scripts/update_full_scans.py add [run1 run2 ...]
+```
+
+This does not automatically bundle the scan though.  To do that (and check for changes that need to be incorporated for older scans) try:
+```
+python scripts/update_full_scans.py update
+```
