@@ -56,7 +56,31 @@ Or in lieu of all that you can just use the python script in offline/src
 python scripts/crunch_runs.py <run-num>
 ```
 
-I've also added a script button to the ODB, so that the last run can be processed from the MIDAS run control page.
+I've set up a crontab which checks for new raw data files every 20 minutes.  This should be fine for most cases, and if it isn't working letting me know.  If that's just not fast enough for you have a few options.
+
+### Manual Option 1
+I've added a button to the MIDAS run control page named 'Process Last Run' which will attempt to process the data from the most recent run that isn't in progress.
+
+### Manual Option 2
+The command line is your friend.  If you supply run numbers to the data processing script it goes for those runs immediately.  Be mindful though, if you run it without arguments it processes all new runs.
+
+```bash
+cd /home/newg2/Applications/gm2-nmr/offline
+python scripts/crunch_runs.py [run1 run2 ...]
+```
+
+### Reprocess a Run
+If it seems like something went wrong processing the run, you can force the computer to reprocess a run like this:
+
+```bash
+cd /home/newg2/Applications/gm2-nmr/offline
+python scripts/reset_run_data.py [run1 run2 ...]
+python scripts/crunch_runs.py [run1 run2 ...]
+```
+The first step erases metadata that was recorded about processing the data and the second steps reprocesses the runs.
+
+### Under the Hood
+The data processing scripts stores metadata about the procedure, so that later checks don't rerun the same programs.  For each step in the data processing it records a checksum for all input files and programs used.  If anything of these change when a full reprocess is triggered then it reruns the data processing routines, otherwise, the files are left as is.
 
 ### Full Scans
 The full scans are just a bunch of runs bundled together for convenience.  There is another python script to track these runs. To add a new set of runs defined as a full scan, try the following:
