@@ -17,7 +17,7 @@
 cd resources/history
 mhelper daq kill
 rm ../.*SHM*
-odbedit -e -gm2-nmr -s 50000000
+odbedit -e gm2-nmr -s 50000000
 > load run%05i.odb
 > set /Runinfo/State 1
 > set "/Runinfo/Transition in progress" 0
