@@ -82,6 +82,19 @@ The first step erases metadata that was recorded about processing the data and t
 ### Under the Hood
 The data processing scripts stores metadata about the procedure, so that later checks don't rerun the same programs.  For each step in the data processing it records a checksum for all input files and programs used.  If anything of these change when a full reprocess is triggered then it reruns the data processing routines, otherwise, the files are left as is.
 
+#### Auto Crunching Process
+The scripts are all in `gm2-nmr/offline/scripts`
+
+1. cron - The crontab runs every 20 minutes and simply calls a bash script, auto_crunch.sh
+1. auto_crunch.sh - This calls a python script, crunch_runs.py without any arguments
+1. crunch_runs.py - Without any arguments the script tries to crunch anything new or uncrunched
+  1. loads the metadata from the final dataset in `gm2-nmr/resources/data/crunched/.processing_metadata.json`
+  1. determine the lowest run_number that hasn't yet been crunched
+  1. double check all newer runs
+
+
+
+
 ### Full Scans
 The full scans are just a bunch of runs bundled together for convenience.  There is another python script to track these runs. To add a new set of runs defined as a full scan, try the following:
 ```
