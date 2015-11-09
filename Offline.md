@@ -90,10 +90,14 @@ The scripts are all in `gm2-nmr/offline/scripts`
 1. crunch_runs.py - Without any arguments the script tries to crunch anything new or uncrunched
   1. loads the metadata from the final dataset in `gm2-nmr/resources/data/crunched/.processing_metadata.json`
   1. determine the lowest run_number that hasn't yet been crunched
-  1. double check all newer runs
-
-
-
+  1. double check all newer runs by calculating md5 checksums for dependent files
+    1. the check sums are stored in a json file for each dataset called .processing_metadata.json
+    1. up to the run before the current run
+    1. get run attributes from the odb dumps (stored in resources/log/run_attributes.json)
+  1. crunch runs
+    1. check rome analyzers
+    1. bundle data into shim dataset
+    1. re-analyze the FID with full phase fit method
 
 ### Full Scans
 The full scans are just a bunch of runs bundled together for convenience.  There is another python script to track these runs. To add a new set of runs defined as a full scan, try the following:
