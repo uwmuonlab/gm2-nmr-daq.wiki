@@ -21,10 +21,13 @@
 
 Here are some links to E821 BNL notes related to the field team. This is a selected subset of the full listing here (taken from [elog 2](https://muon.npl.washington.edu/elog/g2/General+Field+Team/2)
 
-#### General
+#### Papers
 * [Prigl Rough Shimming](http://gm2-docdb.fnal.gov:8080/cgi-bin/ShowDocument?docid=947)
+
+#### Theses
 * [Grossman Thesis](http://gm2-docdb.fnal.gov:8080/cgi-bin/ShowDocument?docid=413)
 * [Redin Thesis](http://gm2-docdb.fnal.gov:8080/cgi-bin/ShowDocument?docid=416)
+* [Deng Thesis](http://gm2-docdb.fnal.gov:8080/cgi-bin/ShowDocument?docid=415)
 
 #### Field measurement
 
