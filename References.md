@@ -28,9 +28,10 @@
 
 ## E821
 
-### Shimming
-* [Prigl - Rough Shimming](http://gm2-docdb.fnal.gov:8080/cgi-bin/ShowDocument?docid=947)
+### Papers
+* [Prigl Rough Shimming](http://gm2-docdb.fnal.gov:8080/cgi-bin/ShowDocument?docid=947)
 * [Grossman Thesis](http://gm2-docdb.fnal.gov:8080/cgi-bin/ShowDocument?docid=413)
+* [Redin Thesis](http://gm2-docdb.fnal.gov:8080/cgi-bin/ShowDocument?docid=416)
 
 ### BNL Notes
 
