@@ -9,4 +9,5 @@ The project tracks the g-2 field data acquisition which is based in the MIDAS fr
 * [Data](https://github.com/uwmuonlab/gm2-nmr-daq/wiki/Data)
 * [Analysis](https://github.com/uwmuonlab/gm2-nmr-daq/wiki/Analysis)
 * [Troubleshooting](https://github.com/uwmuonlab/gm2-nmr-daq/wiki/Troubleshooting)
+* [References](https://github.com/uwmuonlab/gm2-nmr-daq/wiki/References)
 
