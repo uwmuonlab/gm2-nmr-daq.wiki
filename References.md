@@ -1,11 +1,9 @@
 ## Analysis
 
 ### OPERA
-[Shimming Simulations](http://gm2-docdb.fnal.gov:8080/cgi-bin/ShowDocument?docid=909)
-
-[Air Gap Shimming](http://gm2-docdb.fnal.gov:8080/cgi-bin/ShowDocument?docid=2440)
-
-[Edge Shim Spacers](https://muon.npl.washington.edu/elog/g2/General+Field+Team/39)
+* [Shimming Simulations](http://gm2-docdb.fnal.gov:8080/cgi-bin/ShowDocument?docid=909)
+* [Air Gap Shimming](http://gm2-docdb.fnal.gov:8080/cgi-bin/ShowDocument?docid=2440)
+* [Edge Shim Spacers](https://muon.npl.washington.edu/elog/g2/General+Field+Team/39)
 
 ## Hardware
 
@@ -16,14 +14,13 @@
 ### Tophat Shims
 
 ### Shimming Cart
-[engineering drawing](https://muon.npl.washington.edu/elog/g2/General+Field+Team/144)
+* [engineering drawing](https://muon.npl.washington.edu/elog/g2/General+Field+Team/144)
 
 ### Capacitec
 
 ### Laser Tracker
 
 ### Metrolab
-[website](http://www.gmw.com/magnetic_measurements/MetroLab/PT-2025.html)
 
 ### Tilt Sensor
 
@@ -31,6 +28,29 @@
 
 ## E821
 
-[Prigl - Rough Shimming](http://gm2-docdb.fnal.gov:8080/cgi-bin/ShowDocument?docid=947)
+### Shimming
+* [Prigl - Rough Shimming](http://gm2-docdb.fnal.gov:8080/cgi-bin/ShowDocument?docid=947)
+* [Grossman Thesis](http://gm2-docdb.fnal.gov:8080/cgi-bin/ShowDocument?docid=413)
 
-[Grossman Thesis](http://gm2-docdb.fnal.gov:8080/cgi-bin/ShowDocument?docid=413)
+### BNL Notes
+
+Here are some links to E821 BNL notes related to the field team. This is a selected subset of the full listing here (taken from [elog 2](https://muon.npl.washington.edu/elog/g2/General+Field+Team/2)
+
+#### Field measurement
+
+* [Analysis of the Magnetic Field for 2000, Deng et. al,Note 432](http://www.g-2.bnl.gov/private/g2notes/pdf/432.pdf)
+* [Analysis of the Magnetic Field for 1999, Danby et. al, Note 368](http://www.g-2.bnl.gov/private/g2notes/pdf/368.pdf)
+* [Analysis of the Magnetic Field for 1998, Deng et. al, Note 352](http://www.g-2.bnl.gov/private/g2notes/pdf/352.pdf)
+* [Opera 2d Calculations on Rose Shims,Woodle, Note 267](http://www.g-2.bnl.gov/private/g2notes/pdf/267.pdf)
+* [Magnetic Field Measurements at Half Field, Kawall et. al, Note 258](http://www.g-2.bnl.gov/private/g2notes/pdf/258.pdf)
+
+#### Ring Properties
+* [Magnet commissioning: Analysis of the energy extraction data at half and full field , Perdekamp et. al , Note 287](http://www.g-2.bnl.gov/private/g2notes/pdf/287.pdf)
+* [Magnet Specification, Farley, Note 266](http://www.g-2.bnl.gov/private/g2notes/pdf/266.pdf)
+
+#### Beam Tracking
+[Muon Storage, Magnetic Field Averaging and Spin Dynamics Simulations, Redin, Note 381](http://www.g-2.bnl.gov/private/g2notes/pdf/381.pdf)
+[Radial Magnetic Field and Beam Dynamics , Efstathiadis et al, Note 305](http://www.g-2.bnl.gov/private/g2notes/pdf/305.pdf)
+
+#### Inflector Field
+[Model of Inflector Fringe Field , Morse, Note 325](http://www.g-2.bnl.gov/private/g2notes/pdf/325.pdf)
