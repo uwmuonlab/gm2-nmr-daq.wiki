@@ -1,5 +1,9 @@
 ## Rough Shimming
 
+#### Collaboration Meeting Talks
+* Winter 2015
+  - [Kiburg Shimming Update](http://gm2-docdb.fnal.gov:8080/cgi-bin/RetrieveFile?docid=3330)
+
 #### OPERA Simulations
 * [Shimming Simulations](http://gm2-docdb.fnal.gov:8080/cgi-bin/ShowDocument?docid=909)
 * [Air Gap Shimming](http://gm2-docdb.fnal.gov:8080/cgi-bin/ShowDocument?docid=2440)
