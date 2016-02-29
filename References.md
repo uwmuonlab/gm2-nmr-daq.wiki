@@ -4,7 +4,9 @@
 
 ### OPERA
 [Shimming Simulations](http://gm2-docdb.fnal.gov:8080/cgi-bin/ShowDocument?docid=909)
+
 [Air Gap Shimming](http://gm2-docdb.fnal.gov:8080/cgi-bin/ShowDocument?docid=2440)
+
 [Edge Shim Spacers](https://muon.npl.washington.edu/elog/g2/General+Field+Team/39)
 
 ## Hardware
