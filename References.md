@@ -28,6 +28,7 @@ Here are some links to E821 BNL notes related to the field team. This is a selec
 #### Papers
 * [Prigl Rough Shimming](http://gm2-docdb.fnal.gov:8080/cgi-bin/ShowDocument?docid=947)
 * [The Brookhaven Storage Ring Magnet](https://www.bnl.gov/muong-2/papers/g2magnet.pdf)
+* [Danby Draft](http://www.g-2.bnl.gov/publications/magnet_paper.pdf)
 
 #### Theses
 * [Grossman Thesis](http://gm2-docdb.fnal.gov:8080/cgi-bin/ShowDocument?docid=413)
